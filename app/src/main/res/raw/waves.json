@@ -1,0 +1,61 @@
+[
+  {
+    "wave_id": 1,
+    "wave_seq": [
+      {"enemy_id": 0, "time": 1000, "spawn_point_id": 0},
+      {"enemy_id": 0, "time": 1000, "spawn_point_id": 1},
+      {"enemy_id": 0, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 2, "time": 5000}
+    ]
+  },
+  {
+    "wave_id": 2,
+    "wave_seq": [
+      {"enemy_id": 0, "time": 500, "spawn_point_id": 1},
+      {"enemy_id": 0, "time": 1000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 3000, "spawn_point_id": 1},
+      {"enemy_id": 0, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 4000, "spawn_point_id": 1},
+      {"enemy_id": 2, "time": 7000}
+    ]
+  },
+  {
+    "wave_id": 3,
+    "wave_seq": [
+      {"enemy_id": 0, "time": 1000, "spawn_point_id": 0},
+      {"enemy_id": 0, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 1},
+      {"enemy_id": 1, "time": 3000, "spawn_point_id": 1},
+      {"enemy_id": 0, "time": 5000, "spawn_point_id": 1},
+      {"enemy_id": 2, "time": 10000}
+    ]
+  },
+  {
+    "wave_id": 4,
+    "wave_seq": [
+      {"enemy_id": 1, "time": 500, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 1500, "spawn_point_id": 1},
+      {"enemy_id": 0, "time": 2000, "spawn_point_id": 1},
+      {"enemy_id": 0, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 2, "time": 8000},
+      {"enemy_id": 3, "time": 15000}
+    ]
+  },
+  {
+    "wave_id": 5,
+    "wave_seq": [
+      {"enemy_id": 0, "time": 1000, "spawn_point_id": 1},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 0, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 2000, "spawn_point_id": 0},
+      {"enemy_id": 1, "time": 3000, "spawn_point_id": 1},
+      {"enemy_id": 2, "time": 12000},
+      {"enemy_id": 2, "time": 15000},
+      {"enemy_id": 2, "time": 16000}
+    ]
+  }
+]

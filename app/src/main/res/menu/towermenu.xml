@@ -1,0 +1,22 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/fireTurret"
+        android:title="FireTurret"
+        android:icon="@drawable/building_inferno_tower_sprite_2"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/XBowTurret"
+        android:title="XBowTurret"
+        android:icon="@drawable/building_xbow_sprite_26"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/Delete"
+        android:title="Delete"
+        android:icon="@drawable/baseline_delete_24"
+        app:showAsAction="ifRoom"/>
+
+</menu>
